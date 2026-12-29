@@ -1,0 +1,154 @@
+<!doctype html><!doctype html><html lang="en"><meta charset="utf-8"><link rel="manifest" href="manifest.webmanifest"><meta name="theme-color" content="#4b0f45"><title>2027: Glorious Things</title>
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="apple-mobile-web-app-capable" content="yes">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,700;1,600&family=Nunito:wght@400;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#fff3fa;--card:#fff;--ink:#3d0a45;--mute:#7d3d80;--rose:#e6007a;--pink:#ff9fd0;--lilac:#d4a5ff;color-scheme:light;box-sizing:border-box;padding:env(safe-area-inset-top,0) 0 env(safe-area-inset-bottom,0)}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]){--bg:#2a1025;--card:#3d1a36;--ink:#ffeaf3;--mute:#e0aecb;--pink:#642a50;--lilac:#473064;color-scheme:dark}}
+:root[data-theme=dark]{--bg:#2a1025;--card:#3d1a36;--ink:#ffeaf3;--mute:#e0aecb;--pink:#642a50;--lilac:#473064;color-scheme:dark}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.45 Nunito,system-ui,sans-serif}
+main{max-width:560px;margin:auto;padding:16px 16px 140px}
+header{background:linear-gradient(135deg,#ff2e93,#a93cf0 55%,#ff7a3d);color:#fff;border-radius:0 0 50% 50%/0 0 24px 24px;text-align:center;padding:18px 12px 26px}
+h1{font:700 2.1rem 'Dancing Script',cursive;margin:0}
+button,input{font:inherit;color:inherit;border-radius:99px;border:2px solid var(--pink);background:var(--card);padding:8px 12px}button{cursor:pointer}
+input{min-width:0}.row{display:flex;gap:6px;margin:10px 0}.row>*{flex:1}.row .on,.go{background:var(--rose);border-color:var(--rose);color:#fff;font-weight:700}
+.row button{padding:8px 2px}.row .small{flex:0 0 46px}
+ul{list-style:none;padding:0}li{display:flex;gap:10px;align-items:flex-start;background:var(--card);border-radius:20px;padding:14px;margin:8px 0}
+li input[type=checkbox]{width:26px;height:26px;accent-color:var(--rose);flex:none;margin:0}
+.t{flex:1}.t span{display:block;overflow-wrap:anywhere}.done span{text-decoration:line-through;color:var(--mute)}
+.money{font-size:.85rem;color:var(--mute);margin-top:6px}.money input{width:80px;padding:2px 8px}
+.x{border:0;background:none;color:var(--mute);padding:0 4px}.chips{display:flex;flex-wrap:wrap;gap:6px}.chips button{background:var(--lilac);border:0;font-size:.9rem}
+#mic{position:fixed;bottom:calc(env(safe-area-inset-bottom,0px) + 18px);left:50%;transform:translateX(-50%);white-space:nowrap;padding:16px 30px;font-size:1.15rem;box-shadow:0 6px 20px #c92f6d66}
+#toast{position:fixed;left:12px;right:12px;bottom:100px;max-width:540px;margin:auto;background:var(--ink);color:var(--bg);padding:12px 16px;border-radius:20px;white-space:pre-line}
+.petal{position:fixed;pointer-events:none;font-size:1.6rem;animation:up 1.1s ease-out forwards}@keyframes up{to{transform:translateY(-110px) rotate(90deg);opacity:0}}
+@media(prefers-reduced-motion:reduce){.petal{display:none}}[hidden]{display:none!important}
+.cal{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:4px;text-align:center}.cal button{padding:6px 0;border-radius:12px;min-height:48px;font-size:.85rem}.cal .on{background:var(--rose);color:#fff}
+header h1{text-shadow:0 2px 6px #0004}.me{width:110px;height:110px;border-radius:50%;border:5px solid #ffd23f;background:#fff;display:grid;place-items:center;margin:10px auto 4px;font-size:62px;overflow:hidden;cursor:pointer}.me img{width:100%;height:100%;object-fit:cover}.week{background:#ffe866;color:#3d0a45;border-radius:22px;padding:4px 12px;margin:12px 0}.week li{background:#fff;--mute:#7d3d80}.wk{display:block;width:100%;text-align:left;border-radius:18px;margin:6px 0;border-color:#ffb300}
+:root:root:root{--bg:#fff0fb;--card:#fff;--ink:#3b0050;--mute:#8a1f8f;--rose:#ff007f;--pink:#ff66c4;--lilac:#c77dff;color-scheme:light}
+header{background:linear-gradient(135deg,#ff007f,#c400ff 55%,#ff6a00)}.row button:not(.on):not(.go){background:#fff36b;color:#3b0050;border-color:#ffc400}
+.me{width:180px;height:180px;font-size:104px;border-width:7px;border-color:#ffe600}
+.cheer{position:fixed;inset:0;z-index:20;background:#ff007fd9;display:grid;place-items:center;padding:24px;text-align:center}.cheer>div{background:#fff;border:8px solid #ffe600;border-radius:32px;padding:24px;max-width:360px}.cheer .big{font-size:56px}.cheer button{margin:6px}.cheer .word{font-size:1.4rem;font-weight:700;color:#e6007a}
+
+:root:root:root{--bg:#fbf5ef;--card:#fff;--ink:#35102f;--mute:#805a75;--rose:#a3195b;--pink:#ecd3c0;--lilac:#f3e4ee}
+header{background:radial-gradient(circle at 50% 0,#8a1d6b,#4b0f45 55%,#2a0830);border-bottom:4px solid #d9a95b;border-radius:0 0 40px 40px;padding:26px 16px}
+h1,h2,h3,#verse{font-family:'Cormorant Garamond',Georgia,serif}header h1{color:#f3cd86;font-size:2.7rem;letter-spacing:.5px}#verse{font-size:1.45rem;font-style:italic}
+.me{width:170px;height:210px;border-radius:100px 100px 22px 22px;border:3px solid #f3cd86;outline:1px solid #f3cd86;outline-offset:6px;margin:18px auto 12px;background:#fbf5ef}
+.row button:not(.on):not(.go){background:#fff;color:#35102f;border:1px solid #d9a95b;border-radius:14px}.row .on{background:#4b0f45;border-color:#4b0f45;color:#f3cd86}.go{background:linear-gradient(120deg,#a3195b,#6d1463);border:0}
+li{border:1px solid #ecd3c0;box-shadow:0 4px 14px #4b0f4512}h2{font-size:1.8rem;margin:18px 0 6px}
+.week{background:#f7e7c9}.wk,.chips button{border:1px solid #d9a95b;background:#fffaf1}.cheer{background:#2a0830e6}.cheer>div{border:3px solid #d9a95b}
+</style>
+<header><h1 id="hi">Glorious Things</h1><div><b id="verse">“Glorious things are said of me”</b><br><small id="ref">My 2027 word, from Psalm 87:3</small></div><label class="me" for="pic" id="me" title="Add your photo">👸🏾</label><small id="tip">Tap the circle to add your photo</small><input id="pic" type="file" accept="image/*" hidden><div id="love"></div></header>
+<main>
+<div id="gate"><p>Make this little space yours.</p><div class="row"><input id="name" placeholder="Your name" aria-label="Your name"></div><div class="row"><input id="pin" type="password" inputmode="numeric" maxlength="4" placeholder="4-digit PIN" aria-label="4-digit PIN"></div><div class="row"><button class="go" id="enter">Open my journal 💕</button></div><p id="err"></p></div>
+<div id="app" hidden><div class="row"><button type="button" id="prof">👤 Edit my profile</button></div>
+<form id="edit" hidden><label>My name<div class="row"><input id="ename"></div></label><label>My scripture<div class="row"><input id="everse"></div></label><label>Line under it<div class="row"><input id="eref"></div></label><div class="row"><button class="go">Save</button></div></form>
+<nav class="row" id="tabs"></nav><div id="view"></div>
+<form class="row" id="cmd"><input id="say" placeholder="3rd January, read Genesis 1" aria-label="Type or dictate a goal"><button class="go" style="flex:0">Add</button></form>
+<button id="mic" class="go">🎀 Speak Goal</button></div></main>
+<div id="toast" role="status" hidden></div>
+<script>
+const $=i=>document.getElementById(i),KEY='glorious-girl-2027';
+let S=null;try{S=JSON.parse(localStorage.getItem(KEY))}catch(e){}
+const M='January February March April May June July August September October November December'.split(' ');
+const COL={d:'Daily',w:'Weekly',m:'Monthly',q:'Quarterly'};
+const iso=d=>d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0');
+const at=s=>new Date(s+'T12:00');
+const now=new Date(),clamp=d=>d.getFullYear()===2027?d:new Date(d<new Date(2027,0,1)?'2027-01-01T12:00':'2027-12-31T12:00');
+let day=iso(clamp(now)),tab='A',col='d',timer;
+const key=(c,s)=>{const d=at(s);if(c==='d')return s;if(c==='w')return s.slice(0,7)+'-W'+Math.ceil(d.getDate()/7);if(c==='m')return s.slice(0,7);if(c==='q')return 'Q'+(Math.floor(d.getMonth()/3)+1);return 'A'};
+const nice=s=>at(s).toLocaleDateString('en-GB',{weekday:'short',day:'numeric',month:'long'});
+const label=(c,k)=>c==='d'?nice(k):c==='w'?M[+k.slice(5,7)-1]+', Week '+k.slice(-1):c==='m'?M[+k.slice(5)-1]:c==='q'?k:'my 2027 vision';
+const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(S))}catch(e){toast('I could not save on this device.')}};
+const el=(t,p={},...k)=>{const e=Object.assign(document.createElement(t),p);e.append(...k);return e};
+const IDEAS={a:[],q:[],m:[],w:[],d:[]};
+function put(c,t,budget=0){const k=key(c,day);const x={id:Date.now()+Math.random(),c,k,t,budget,spent:0,done:false};S.items.push(x);return x}
+function toast(msg,undo,ms=5000){const t=$('toast');t.replaceChildren(el('div',{textContent:msg}));if(undo)t.append(el('button',{textContent:'Undo',onclick:()=>{undo();save();render();t.hidden=true}}));t.hidden=false;clearTimeout(timer);timer=setTimeout(()=>t.hidden=true,ms)}
+let screen='home',open=null;
+const wstart=s=>s.slice(0,8)+String(Math.ceil(+s.slice(8)/7)*7-6).padStart(2,'0');
+function move(n){let d=at(day);if(col==='w'){d=at(wstart(day));const m=d.getMonth();if(n>0){d.setDate(d.getDate()+7);if(d.getMonth()!==m)d.setDate(1)}else{d.setDate(d.getDate()-1);d=at(wstart(iso(d)))}}else d.setDate(d.getDate()+n);day=iso(clamp(d));render()}
+const go=(c,s)=>{col=c;day=s;screen='list';open=at(s).getMonth();render();scrollTo(0,0)};
+const has=(c,k)=>S.items.some(x=>x.c===c&&x.k===k);
+const btn=(textContent,onclick,className='')=>el('button',{type:'button',textContent,onclick,className});
+function home(V,qn){
+V.append(el('h2',{textContent:'Quarter '+(qn+1)}),el('div',{className:'row'},btn('🌟 My Quarter '+(qn+1)+' goals',()=>go('q',iso(new Date(2027,qn*3,1))))));
+for(let m=qn*3;m<qn*3+3;m++){const first=iso(new Date(2027,m,1));
+V.append(el('div',{className:'row'},btn(M[m]+(open===m?'  ▲':'  ▼'),()=>{open=open===m?null:m;col=open===null?'q':'m';day=first;render()},open===m?'on':'')));
+if(open!==m)continue;
+const box=el('div',{className:'cal'},...['Mo','Tu','We','Th','Fr','Sa','Su'].map(t=>el('b',{textContent:t})));
+const blank=(at(first).getDay()+6)%7,len=new Date(2027,m+1,0).getDate();
+for(let i=0;i<blank;i++)box.append(el('i'));
+for(let n=1;n<=len;n++){const s=iso(new Date(2027,m,n)),dot=has('d',s);const e=btn(n+(dot?' 💗':''),()=>go('d',s),s===iso(new Date())?'on':'');e.ariaLabel=nice(s)+(dot?', has goals':'');box.append(e)}
+const weeks=Array.from({length:Math.ceil(len/7)},(_,i)=>{const s=iso(new Date(2027,m,i*7+1)),g=S.items.filter(x=>x.c==='w'&&x.k===key('w',s));return btn('📝 Week '+(i+1)+' ('+(i*7+1)+'–'+Math.min(i*7+7,len)+')'+(g.length?': '+g.map(x=>x.t).join(', '):': add goals'),()=>go('w',s),'wk')});
+V.append(el('h3',{textContent:'Weekly goals'}),...weeks,el('h3',{textContent:'Daily goals'}),box,el('div',{className:'row'},btn('🌷 '+M[m]+' goals',()=>go('m',first))))}}
+function adder(c){const i=el('input',{placeholder:c==='a'?'Add to my vision, e.g. Buy a new car':'Write a goal'});i.ariaLabel=i.placeholder;
+return el('form',{className:'row',onsubmit:e=>{e.preventDefault();const t=i.value.trim();if(t){put(c,t);save();render()}}},i,el('button',{className:'go',textContent:'＋ Add',style:'flex:0 0 auto'}))}
+function render(){
+const qn=Math.floor(at(day).getMonth()/3);
+$('tabs').replaceChildren(btn('Vision ✨',()=>{tab='A';render()},tab==='A'?'on':''),...[0,1,2,3].map(i=>btn('Q'+(i+1),()=>{tab='Q';screen='home';open=null;col='q';day=iso(new Date(2027,i*3,1));render()},tab==='Q'&&qn===i?'on':'')));
+const c=tab==='A'?'a':col,k=key(c,day),V=$('view');V.replaceChildren();
+if(tab==='Q'&&screen==='home')return home(V,qn);
+if(tab==='Q'){V.append(el('div',{className:'row'},btn('‹ Back to '+(col==='q'?'Quarter '+(qn+1):M[at(day).getMonth()]),()=>{screen='home';if(col==='q'){open=null}else{open=at(day).getMonth();col='m'}render()})));
+if(col==='d'||col==='w')V.append(el('div',{className:'row'},btn('‹ Previous '+(col==='d'?'day':'week'),()=>move(-1)),btn('Next '+(col==='d'?'day':'week')+' ›',()=>move(1))))}
+const list=S.items.filter(x=>x.c===c&&x.k===k),sum=f=>list.reduce((a,x)=>a+x[f],0);
+V.append(el('h2',{textContent:label(c,k)}),el('div',{textContent:list.length?`${list.filter(x=>x.done).length} of ${list.length} done 💗`:'A fresh page. Tap Speak Goal and tell me your plans 🌷'}),el('ul',{},...list.map(row)),adder(c));
+if(c==='d'){const w=S.items.filter(x=>x.c==='w'&&x.k===key('w',day));V.querySelector('h2').before(el('div',{className:'week'},el('h3',{textContent:'This week: '+label('w',key('w',day))}),el('ul',{},...w.map(row)),btn(w.length?'Open week':'＋ Add week goals',()=>go('w',wstart(day)),'wk')))}
+const ideas=IDEAS[c].filter(i=>!list.some(x=>x.t===i.split('|')[0]));
+if(ideas.length)V.append(el('p',{textContent:'Tap to add, only if you want it:'}),el('div',{className:'chips'},...ideas.map(i=>{const[t,b]=i.split('|');return btn('＋ '+t,()=>{put(c,t,+b||0);save();render()})})))}
+// One sentence into separate points: "next", or a new action word.
+const VERBS='read|braid|drink|pray|buy|sweep|mop|wash|cook|clean|visit|attend|register|enroll|exercise|write|send|pay|go|fast|meditate|iron|learn|practise|practice|finish|start|save|wake|jog|bake|sell|fix|organise|organize|prepare|reach';
+function split(s){return s.replace(/\b(next point|next|number (?:one|two|three|four|five))\b/gi,',')
+.replace(/\s+(?=i (?:will|want|need|am|have to)\b)/gi,', ')
+.replace(new RegExp(`(\\S+)\\s+(?=(?:${VERBS})\\b)`,'gi'),(m,w)=>/^(to|and|then|also|i|will|my|the|a|an|of|for|please|add|go|on|in|have|finish|start|[,.;])$/i.test(w)||/[,.;]$/.test(w)?m:w+', ')}
+const PRAISE=['More grace!','You are loved by God.','Money comes to you every day.','You are God’s favourite.','You did well today, baby girl!','You are God’s chosen.','You are a big woman. You own companies and businesses.','You are beautiful.','You can do it by the help of the Holy Spirit.','The Holy Spirit is with you.','The Holy Spirit guides you.','Glorious things are said of you.'];
+function repeat(x){const d=at(x.k),m=d.getMonth(),added=[];for(d.setDate(d.getDate()+1);d.getMonth()===m;d.setDate(d.getDate()+1)){const k=iso(d);if(!S.items.some(y=>y.c==='d'&&y.k===k&&y.t===x.t)){const y={...x,id:Date.now()+Math.random(),k,done:false};S.items.push(y);added.push(y)}}save();render();toast(added.length?'Repeated “'+x.t+'” on the rest of '+M[m]+' 🔁':'It is already on the rest of this month.',added.length?()=>{S.items=S.items.filter(y=>!added.includes(y))}:null)}
+function cheer(k){const g=S.items.filter(x=>x.c==='d'&&x.k===k);if(!g.every(x=>x.done))return;
+const next=at(k);next.setDate(next.getDate()+1);const more=next.getFullYear()===2027;
+const o=el('div',{className:'cheer',role:'dialog',ariaLabel:'Congratulations'});
+o.append(el('div',{},el('div',{className:'big',textContent:'🎉👑🎉'}),el('h2',{textContent:'Done for your day, '+S.name+'!'}),el('p',{textContent:'You finished all your tasks for '+nice(k)+'.'}),el('p',{className:'word',textContent:PRAISE[Math.round((at(k)-at('2027-01-01'))/864e5)%PRAISE.length]+' 💖'}),
+...(more?[btn('On to the next day ›',()=>{o.remove();tab='Q';go('d',iso(next))},'go')]:[]),btn('Close',()=>o.remove())));document.body.append(o)}
+function row(x){
+return el('li',{className:x.done?'done':''},el('input',{type:'checkbox',checked:x.done,ariaLabel:x.t,onchange:e=>{x.done=e.target.checked;save();if(x.done){const p=el('div',{className:'petal',textContent:'🌸💖✨'}),r=e.target.getBoundingClientRect();p.style.left=r.left+'px';p.style.top=r.top+'px';document.body.append(p);setTimeout(()=>p.remove(),1200)}render();if(x.done&&x.c==='d')cheer(x.k)}}),
+el('div',{className:'t'},el('span',{textContent:x.t,contentEditable:'true',onblur:e=>{x.t=e.target.textContent.trim()||x.t;save()}})),
+...(x.c==='d'?[el('button',{className:'x',textContent:'🔁',title:'Repeat for the rest of the month',ariaLabel:'Repeat for the rest of the month',onclick:()=>repeat(x)})]:[]),
+el('button',{className:'x',textContent:'✕',ariaLabel:'Delete',onclick:()=>{S.items=S.items.filter(y=>y!==x);save();render();toast('Removed '+x.t,()=>S.items.push(x),2000)}}))}
+function hear(text){
+const openDay=tab==='Q'&&screen==='list'&&col==='d';const added=[],names=[];let c=null,d=day,dup=0;const start=day,startTab=tab;
+const mn='('+M.join('|')+')';
+for(let s of split(text.replace(/(\d),(\d{3})/g,'$1$2')).replace(/sweep and mop/gi,'Sweep & mop').split(/[,;]\s*|\.\s+|\bthen\b|\balso\b/i)){
+const setDate=(m,n)=>{const i=M.findIndex(v=>v.toLowerCase()===m.toLowerCase());d=iso(new Date(2027,i,Math.min(+n||1,new Date(2027,i+1,0).getDate())));c=n?'d':'m'};
+const cut=(r,f)=>{s=s.replace(r,(...a)=>{f(...a);return''})};
+let wk=0;cut(/\b(?:(?:in|for|on)\s+)?week\s+(1|2|3|4|5|one|two|three|four|five)(?:\s+(?:of|in))?\b/i,(_,n)=>wk=+n||['one','two','three','four','five'].indexOf(n.toLowerCase())+1);
+cut(new RegExp(`\\b(?:on\\s+)?(?:the\\s+)?(\\d{1,2}|first)(?:st|nd|rd|th)?\\s+(?:of\\s+)?${mn}\\b`,'i'),(_,n,m)=>setDate(m,n==='first'?1:n));
+cut(new RegExp(`\\b(?:(?:on|in|for)\\s+)?${mn}\\s+(\\d{1,2})(?:st|nd|rd|th)?\\b`,'i'),(_,m,n)=>setDate(m,n));
+cut(new RegExp(`\\b(?:in|for)\\s+${mn}\\b|\\b(january|february|april|june|july|august|september|october|november|december)\\b`,'i'),(_,a,b)=>setDate(a||b));
+cut(/\b(today|tomorrow)\b/i,(_,w)=>{if(openDay&&/today/i.test(w)){c='d';return}const t=new Date();if(/tom/i.test(w))t.setDate(t.getDate()+1);d=iso(clamp(t));c='d'});
+cut(/\b(?:(?:in|for)\s+)?(?:q\s?([1-4])|quarter\s+([1-4]|one|two|three|four))\b/i,(_,a,b)=>{const q=+(a||b)||['one','two','three','four'].indexOf(b.toLowerCase())+1;d=iso(new Date(2027,(q-1)*3,1));c='q'});
+[['d','daily'],['w','weekly|this week'],['m','monthly|this month'],['q','quarterly|this quarter'],['a','vision|annual|yearly']].forEach(([v,w])=>cut(new RegExp(`\\b(?:(?:in|to|for|on)\\s+)?(?:(?:my|the)\\s+)?(?:${w})(?:\\s+(?:column|tab|goals?))?\\b`,'i'),()=>c=v));
+if(wk){const b=at(d);d=iso(new Date(2027,b.getMonth(),Math.min((wk-1)*7+1,new Date(2027,b.getMonth()+1,0).getDate())));c='w'}
+for(let t of s.split(/\band\b/i)){let b=0;
+t=t.trim().replace(/^(?:(?:please|add|put|i am|i have to|i'm|i will|i want to|i need to|remind me to|on|i)\b\s*)+/i,'').replace(/[\s.!?]+$/,'').trim();
+if(!t)continue;t=t[0].toUpperCase()+t.slice(1);
+const cc=c||(tab==='A'?'a':col),keep=day;day=d;const x=put(cc,t,b);day=keep;
+if(x){added.push(x);names.push(t+' → '+(cc==='a'?'':COL[cc]+', ')+label(cc,x.k));day=d;col=cc==='a'?col:cc;tab=cc==='a'?'A':'Q';screen='list'}else dup++}}
+if(added.length)open=at(day).getMonth();save();render();
+toast(added.length?'Written for you 💕\n'+names.join('\n'):dup?'That is already on your list.':'Tell me what you plan to do, not only the date.',added.length?()=>{S.items=S.items.filter(x=>!added.includes(x));day=start;tab=startTab}:null)}
+const SR=window.SpeechRecognition||window.webkitSpeechRecognition;let rec;
+const fallback=()=>{toast('Voice is not available here. Tap the box, then the mic on your keyboard, speak, and press Add.');$('say').focus()};
+$('mic').onclick=()=>{if(rec)return rec.stop();if(!SR)return fallback();
+let heard='';rec=new SR();rec.lang='en-GH';rec.interimResults=true;rec.continuous=true;
+rec.onresult=e=>{const parts=[];for(const r of e.results){const t=r[0].transcript.trim(),l=parts[parts.length-1];if(l&&t.toLowerCase().startsWith(l.toLowerCase()))parts[parts.length-1]=t;else if(t)parts.push(t)}heard=parts.join(', ');toast(heard)};
+rec.onerror=fallback;rec.onend=()=>{rec=null;$('mic').textContent='🎀 Speak Goal';if(heard)hear(heard)};
+try{rec.start();$('mic').textContent='💗 Listening, tap to finish'}catch(e){rec=null;fallback()}};
+$('cmd').onsubmit=e=>{e.preventDefault();if($('say').value.trim())hear($('say').value);$('say').value=''};
+function face(){if(S&&S.verse){$('verse').textContent='“'+S.verse+'”';$('ref').textContent=S.ref||''}if(S&&S.photo){$('me').replaceChildren(el('img',{src:S.photo,alt:'Me'}));$('tip').hidden=true}}
+$('pic').onchange=e=>{const f=e.target.files[0];if(!f)return;if(!S)return toast('Create your profile first, then add your photo.');const img=new Image();img.onload=()=>{const c=el('canvas',{width:320,height:320}),z=Math.min(img.width,img.height);c.getContext('2d').drawImage(img,(img.width-z)/2,(img.height-z)/2,z,z,0,0,320,320);S.photo=c.toDataURL('image/jpeg',.8);URL.revokeObjectURL(img.src);save();face()};img.src=URL.createObjectURL(f)};
+if(S){for(const x of S.items)if(x.c==='w'&&!x.k.includes('W'))x.k=key('w',x.k<'2027'?'2027-01-01':x.k);save()}face();
+$('love').textContent=['You are doing glorious things.','Little steps, lovely year.','Your future is blooming.','Grace for today, beautiful.','One tick at a time, queen.'][now.getDate()%5];
+$('name').hidden=!!S;if(S)$('name').parentNode.hidden=true;
+$('enter').onclick=()=>{const p=$('pin').value,n=$('name').value.trim();
+if(!/^\d{4}$/.test(p)||!S&&!n)return $('err').textContent='Please add your name and a 4-digit PIN.';
+if(!S){S={name:n,pin:p,items:[]};save()}else if(S.pin!==p)return $('err').textContent='That PIN does not match. Try again.';
+$('gate').hidden=true;$('app').hidden=false;$('hi').textContent='Hi '+S.name+' 🌸';render()};
+$('prof').onclick=()=>{$('edit').hidden=!$('edit').hidden;$('ename').value=S.name;$('everse').value=$('verse').textContent.replace(/[“”]/g,'');$('eref').value=$('ref').textContent};
+$('edit').onsubmit=e=>{e.preventDefault();S.name=$('ename').value.trim()||S.name;S.verse=$('everse').value.replace(/[“”]/g,'').trim()||S.verse;S.ref=$('eref').value.trim();save();face();$('hi').textContent='Hi '+S.name+' 🌸';$('edit').hidden=true;toast('Saved 💕')};
+if('serviceWorker' in navigator)navigator.serviceWorker.register('sw.js');
+</script>
